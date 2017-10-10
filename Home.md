@@ -8,10 +8,10 @@ using Gradle, with Data Fabric.
 * [Setup](Installation#configuration)
 
 ### II. Tasks
-* [List jobs](Tasks/ListJobs)
-* [Create job](Tasks/CreateJob) ([Examples](Tasks/CreateJob#Examples))
-* [Update job](Tasks/UpdateJob) ([Examples](Tasks/UpdateJob#Examples))
-* [Export job](Tasks/ExportJob) ([Examples](Tasks/ExportJob#Examples))
-* [Export all jobs](Tasks/ExportAllJobs) ([Examples](Tasks/ExportAllJobs#Examples))
-* [Import job](Tasks/ImportJob) ([Examples](Tasks/ImportJob#Examples))
-* [Import all jobs](Tasks/ImportAllJobs) ([Examples](Tasks/ImportAllJobs#Examples))
+* [List jobs](ListJobs)
+* [Create job](CreateJob) ([Examples](CreateJob#Examples))
+* [Update job](UpdateJob) ([Examples](UpdateJob#Examples))
+* [Export job](ExportJob) ([Examples](ExportJob#Examples))
+* [Export all jobs](ExportAllJobs) ([Examples](ExportAllJobs#Examples))
+* [Import job](ImportJob) ([Examples](ImportJob#Examples))
+* [Import all jobs](ImportAllJobs) ([Examples](ImportAllJobs#Examples))
