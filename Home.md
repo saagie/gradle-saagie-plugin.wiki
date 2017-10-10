@@ -4,14 +4,14 @@ On this wiki you will find description of each functionality of the plugin to in
 using Gradle, with Data Fabric.
 
 ### I. Setup and Configuration
-* [Prerequisites](Installation.md#prerequisites)
-* [Setup](Installation.md#configuration)
+* [Prerequisites](Installation#prerequisites)
+* [Setup](Installation#configuration)
 
 ### II. Tasks
-* [List jobs](Tasks/ListJobs.md)
-* [Create job](Tasks/CreateJob.md) ([Examples](Tasks/CreateJob.md#Examples))
-* [Update job](Tasks/UpdateJob.md) ([Examples](Tasks/UpdateJob.md#Examples))
-* [Export job](Tasks/ExportJob.md) ([Examples](Tasks/ExportJob.md#Examples))
-* [Export all jobs](Tasks/ExportAllJobs.md) ([Examples](Tasks/ExportAllJobs.md#Examples))
-* [Import job](Tasks/ImportJob.md) ([Examples](Tasks/ImportJob.md#Examples))
-* [Import all jobs](Tasks/ImportAllJobs.md) ([Examples](Tasks/ImportAllJobs.md#Examples))
+* [List jobs](Tasks/ListJobs)
+* [Create job](Tasks/CreateJob) ([Examples](Tasks/CreateJob#Examples))
+* [Update job](Tasks/UpdateJob) ([Examples](Tasks/UpdateJob#Examples))
+* [Export job](Tasks/ExportJob) ([Examples](Tasks/ExportJob#Examples))
+* [Export all jobs](Tasks/ExportAllJobs) ([Examples](Tasks/ExportAllJobs#Examples))
+* [Import job](Tasks/ImportJob) ([Examples](Tasks/ImportJob#Examples))
+* [Import all jobs](Tasks/ImportAllJobs) ([Examples](Tasks/ImportAllJobs#Examples))
