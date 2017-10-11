@@ -35,7 +35,7 @@ The job export works with any job type.
 
 #### Properties explanation
 * **id** *(mandatory)*
-    - The job id on Data Fabric to update. If provided, will override idFile's id.
+    - The job id on Data Fabric to export. If provided, will override idFile's id.
     - type: **int**
     - default: 0
 
