@@ -7,6 +7,7 @@ The task can be launched with the command ```gradle exportJob```.
 ### Configuration
 
 The configuration job allows to export multiple jobs at the same time.
+When exporting multiple jobs, job id will prefix the archive name.
 
 #### Configuration object
 
