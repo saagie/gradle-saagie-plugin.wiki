@@ -11,6 +11,11 @@
 * [Import job](ImportJob) ([Examples](ImportJob#Examples))
 * [Import all jobs](ImportAllJobs) ([Examples](ImportAllJobs#Examples))
 * [Delete Job](DeleteJob) ([Examples](DeleteJob#Examples))
+* [Create variable](CreateVariable) ([Examples](CreateVariable#Examples))
+* [Update variable](UpdateVariable) ([Examples](UpdateVariable#Examples))
+* [Export variable](ExportVariable) ([Examples](ExportVariable#Examples))
+* [Export all variables](ExportAllVariables) ([Examples](ExportAllVariables#Examples))
+* [Import variables](ImportVariable) ([Examples](ImportVariable#Examples))
 
 ### III. Miscellaneous
 * [Packaging](Packaging)
