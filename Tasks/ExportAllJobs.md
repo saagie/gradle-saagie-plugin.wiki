@@ -1,4 +1,4 @@
-# Export job
+# Export all jobs
 
 This task allows you to export all jobs from your Data Fabric platform into a zip file.
 
