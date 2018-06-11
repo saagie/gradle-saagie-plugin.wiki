@@ -62,7 +62,7 @@ The following are not yet supported:
     - default: 0
 
 * **idFile** *(mandatory)*
-    - This property allow you to the job which id is into the provided file.
+    - This property allow you to update the job which id is into the provided file.
     The complete path has to be provided and write rights on file and directory must be granted.
     If ```id``` property is set it will override this value.
     - type: **string**

@@ -16,6 +16,8 @@
 * [Export variable](ExportVariable) ([Examples](ExportVariable#Examples))
 * [Export all variables](ExportAllVariables) ([Examples](ExportAllVariables#Examples))
 * [Import variables](ImportVariable) ([Examples](ImportVariable#Examples))
+* [Run job](RunJob) ([Examples](RunJob#Examples))
+* [Stop job](StopJob) ([Examples](StopJob#Examples))
 
 ### III. Miscellaneous
 * [Packaging](Packaging)
