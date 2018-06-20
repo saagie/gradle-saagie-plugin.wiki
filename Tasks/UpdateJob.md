@@ -50,9 +50,9 @@ The job update is only allowed for the following job types:
 * R
 * Talend
 * SQOOP
+* Docker
 
 The following are not yet supported:
-* Docker
 * Notebooks
 
 #### Properties explanation
@@ -77,14 +77,13 @@ The following are not yet supported:
     - The type of the job to be created.
     - type: **string**
     - default: java-scala
-    - accepted values: java-scala, spark, python, r, talend, sqoop
+    - accepted values: java-scala, spark, python, r, talend, sqoop, docker
 
 * **category** *(mandatory)*
-    - The category where the job will be created. As ```Smart Apps``` category
-    uses Docker, it is not currently possible to use it.
+    - The category where the job will be created. `dataviz` is ```Smart Apps``` category.
     - type: **string**
     - default: extract
-    - accepted values: extract, processing
+    - accepted values: extract, processing, dataviz
 
 * **fileName** *(mandatory)*
     - The archive file name. If ```target``` property is set, it will be used as path to this archive.
@@ -257,6 +256,27 @@ saagie {
                 releaseNote = 'This release is fine.'
                 email = 'someone@domain.ext'
                 idFile = './sqoop-example.id'
+            }
+        ]}
+}
+```
+
+#### Docker
+```
+saagie {
+    server {...}
+
+    jobs {[
+            {
+                 id = 666
+                 name = 'nginx'
+                 category = 'dataviz'
+                 type = 'docker'
+                 packageUrl = 'nginx'
+                 externalPort = 80
+                 externalSubDomain = 'hudebert'
+                 streaming = true
+                 auth = false
             }
         ]}
 }

@@ -25,7 +25,6 @@ saagie {
         ]}
 
     packaging {
-        exportFile = ''
         currentOnly = true
     }
 }
@@ -44,12 +43,6 @@ The job export works with any job type.
     - This property allow you to the job which id is into the provided file.
     The complete path has to be provided and write rights on file and directory must be granted.
     If ```id``` property is set it will override this value.
-    - type: **string**
-    - default:
-
-* **exportFile**
-    - The name of the archive that will be created. The file name will be ```exportFile```.zip.
-    If the target property is set, the file will be created in this folder.
     - type: **string**
     - default:
 

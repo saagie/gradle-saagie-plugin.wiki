@@ -30,9 +30,9 @@ The job import only works with the following job types:
 * R
 * Talend
 * SQOOP
+* Docker
 
 The following are not yet supported:
-* Docker
 * Notebooks
 
 
