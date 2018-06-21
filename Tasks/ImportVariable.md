@@ -21,12 +21,23 @@ saagie {
     packaging {
         importFile = ''
     }
+
+    variables {[
+        {
+            name = <variable_name>
+        }
+    ]}
 }
 ```
 
 #### Properties explanation
 * **importFile**
     - The variable file to import.
+    - type: **string**
+    - default:
+
+* **name**
+    - Named variables will be excluded from import file.
     - type: **string**
     - default:
 
